@@ -7,7 +7,7 @@ export default function Perfil() {
       <div className="flex flex-col gap-6">
         <div className="flex items-center gap-3 text-[0.6rem] uppercase tracking-[0.4em] text-[color:var(--muted)]">
           <span className="text-[color:var(--accent)]">//</span>
-          ficha del personaje · lvl 28
+          ficha del personaje · lvl 20
         </div>
         <h1 className="font-display text-4xl leading-tight sm:text-5xl">
           Tomás Marín
