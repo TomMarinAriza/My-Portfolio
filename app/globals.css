@@ -199,9 +199,7 @@ body {
 }
 
 .profile-avatar {
-  border: 2px solid rgba(139, 200, 227, 0.72);
   box-shadow: 0 0 0 5px rgba(139, 200, 227, 0.1);
-  object-position: center 8%;
   animation: avatar-arrive 0.75s 0.12s ease-out both;
 }
 

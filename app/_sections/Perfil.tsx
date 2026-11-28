@@ -11,15 +11,16 @@ export default function Perfil() {
           sincronización de memoria · portafolio
         </div>
         <div className="flex items-center gap-4 sm:gap-6">
-          <Image
-            src="/foto-tomas.jpeg"
-            alt="Retrato de Tomás Marín Ariza"
-            width={144}
-            height={144}
-            priority
-            sizes="(min-width: 640px) 96px, 80px"
-            className="profile-avatar h-20 w-20 shrink-0 rounded-full object-cover sm:h-24 sm:w-24"
-          />
+          <div className="profile-avatar relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[color:var(--accent)] sm:h-24 sm:w-24">
+            <Image
+              src="/foto-tomas.jpeg"
+              alt="Retrato de Tomás Marín Ariza"
+              fill
+              priority
+              sizes="(min-width: 640px) 96px, 80px"
+              className="scale-[1.45] object-cover object-[center_8%] [transform-origin:center_24%]"
+            />
+          </div>
           <h1 className="animus-title font-display text-3xl leading-tight sm:text-5xl">
             <span className="block whitespace-nowrap">
               Tomás Marín<span className="text-[color:var(--accent)]"> Ariza</span>

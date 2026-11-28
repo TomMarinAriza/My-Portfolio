@@ -5,7 +5,7 @@ export default function Nav() {
     <nav className="site-nav sticky top-0 z-20 border-b border-[color:var(--line)] bg-[color:var(--background)]/85 backdrop-blur">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-6 py-4 sm:px-10">
         <Link href="/" className="nav-brand font-display text-lg tracking-[0.35em] text-[color:var(--accent)] sm:text-xl">
-          DEV_GAME
+          TomasGameDev
         </Link>
         <div className="nav-links hidden items-center gap-8 text-[0.6rem] uppercase tracking-[0.45em] text-[color:var(--muted)] sm:flex">
           <a className="transition hover:text-[color:var(--accent)]" href="/#perfil">
@@ -22,7 +22,7 @@ export default function Nav() {
           </a>
         </div>
         <span className="nav-status hidden rounded-full border border-[color:var(--line)] px-3 py-1 text-[0.55rem] uppercase tracking-[0.4em] text-[color:var(--accent)] sm:inline-flex">
-          Online
+          Sincronizado
         </span>
       </div>
       <div className="nav-links flex flex-wrap justify-center gap-6 border-t border-[color:var(--line)] px-6 py-3 text-[0.55rem] uppercase tracking-[0.4em] text-[color:var(--muted)] sm:hidden">
