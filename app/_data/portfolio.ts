@@ -26,6 +26,15 @@ export const projects: Project[] = [
     link: "",
     trailer: "",
   },
+  {
+    title: "dungeon-anticheat",
+    role: "Desarrollador completo",
+    description:
+      "Un pequeño topdown que demuestra como se implementan algoritmos para prevenir alteracion de la informacion en un videojuego usando SHA-256",
+    tags: ["Unity","C#"],
+    link: "https://github.com/TomMarinAriza/dungeon-anticheat",
+    
+  },
 ];
 
 export const skills = [
