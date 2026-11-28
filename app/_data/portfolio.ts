@@ -3,6 +3,14 @@ export type Project = {
   role: string;
   description: string;
   tags: string[];
+  caseStudy: {
+    objective: string;
+    team: string;
+    duration: string;
+    contribution: string;
+    challenge: string;
+    solution: string;
+  };
   link?: string;
   trailer?: string;
 };
@@ -10,30 +18,53 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Asahi: Tamashii no Kitsune",
-    role: "Diseño de niveles, gameplay y programacion",
+    role: "Diseño de niveles, gameplay y programación",
     description:
-      "Plataformero 2D inspirado en la mitologia japonesa donde el jugador controla a un kistune que busca su proposito en el mundo terrenal.",
+      "Plataformero 2D inspirado en la mitología japonesa. Controlas a un kitsune que busca su propósito en el mundo terrenal.",
     tags: ["Unity", "C#", "PC"],
-    link: "https://github.com/TomMarinAriza/Kitsune-videogame-demo",
-    trailer: "",
-  },
-  {
-    title: "Toon market",
-    role: "Programacion, gameplay y diseño de niveles",
-    description:
-      "Juego 3D de supervivencia explorando un centro comercial de toons donde el jugador descubre su oscuro secreto.",
-    tags: ["Godot", "GDScript y C#", "PC"],
+    caseStudy: {
+      objective: "",
+      team: "",
+      duration: "",
+      contribution: "",
+      challenge: "",
+      solution: "",
+    },
     link: "",
     trailer: "",
   },
   {
-    title: "dungeon-anticheat",
-    role: "Desarrollador completo",
+    title: "Toon Market",
+    role: "Programación, gameplay y diseño de niveles",
     description:
-      "Un pequeño topdown que demuestra como se implementan algoritmos para prevenir alteracion de la informacion en un videojuego usando SHA-256",
-    tags: ["Unity","C#"],
+      "Juego 3D de supervivencia en un centro comercial habitado por toons. Explora sus pasillos y descubre el oscuro secreto que oculta.",
+    tags: ["Godot", "GDScript", "C#", "PC"],
+    caseStudy: {
+      objective: "",
+      team: "",
+      duration: "",
+      contribution: "",
+      challenge: "",
+      solution: "",
+    },
+    link: "",
+    trailer: "",
+  },
+  {
+    title: "Dungeon Anti-Cheat",
+    role: "Desarrollo integral",
+    description:
+      "Prototipo top-down en Unity para explorar la integridad de los datos de juego mediante hashes SHA-256.",
+    tags: ["Unity", "C#"],
+    caseStudy: {
+      objective: "",
+      team: "",
+      duration: "",
+      contribution: "",
+      challenge: "",
+      solution: "",
+    },
     link: "https://github.com/TomMarinAriza/dungeon-anticheat",
-    
   },
 ];
 
@@ -41,8 +72,8 @@ export const skills = [
   "Diseño de niveles",
   "Gameplay 2D",
   "Combate y enemigos",
-  "Progresion por habilidades",
-  "Optimizacion",
+  "Progresión por habilidades",
+  "Optimización",
 ];
 
-export const toolset = ["Unity", "Blender", "LibreSprite","Godot","Notion","Git"];
+export const toolset = ["Unity", "Blender", "LibreSprite", "Godot", "Notion", "Git"];
