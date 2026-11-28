@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Perfil() {
   return (
     <section
@@ -8,14 +10,25 @@ export default function Perfil() {
         <div className="animus-status text-[0.6rem] uppercase tracking-[0.3em] text-[color:var(--muted)]">
           sincronización de memoria · portafolio
         </div>
-        <h1 className="animus-title font-display text-4xl leading-tight sm:text-5xl">
-          Tomás Marín
-          <span className="text-[color:var(--accent)]"> Ariza</span>
-          <br />
-          <span className="text-2xl tracking-[0.35em] text-[color:var(--muted)] sm:text-3xl">
-            Game Developer
-          </span>
-        </h1>
+        <div className="flex items-center gap-4 sm:gap-6">
+          <Image
+            src="/foto-tomas.jpeg"
+            alt="Retrato de Tomás Marín Ariza"
+            width={144}
+            height={144}
+            priority
+            sizes="(min-width: 640px) 96px, 80px"
+            className="profile-avatar h-20 w-20 shrink-0 rounded-full object-cover sm:h-24 sm:w-24"
+          />
+          <h1 className="animus-title font-display text-3xl leading-tight sm:text-5xl">
+            <span className="block whitespace-nowrap">
+              Tomás Marín<span className="text-[color:var(--accent)]"> Ariza</span>
+            </span>
+            <span className="mt-1 block text-lg tracking-[0.2em] text-[color:var(--muted)] sm:text-2xl">
+              Game Developer
+            </span>
+          </h1>
+        </div>
         <p className="hud-line max-w-xl text-sm leading-6 text-[color:var(--muted)]">
           Desarrollador de videojuegos enfocado en gameplay, prototipado y diseño de
           niveles. Combino diseño y programación para convertir ideas en sistemas jugables,
@@ -63,28 +76,6 @@ export default function Perfil() {
         </div>
       </div>
       <div className="flex flex-col gap-6">
-        <div
-          className="portrait-frame"
-          role="img"
-          aria-label="Espacio reservado para la foto de Tomás Marín Ariza"
-        >
-          <div className="portrait-placeholder" aria-hidden="true">
-            <svg viewBox="0 0 88 110" fill="none">
-              <circle cx="44" cy="31" r="18" stroke="currentColor" strokeWidth="1.5" />
-              <path
-                d="M12 101c2-24 13-36 32-36s30 12 32 36H12Z"
-                stroke="currentColor"
-                strokeWidth="1.5"
-              />
-            </svg>
-          </div>
-          <div className="absolute inset-x-0 bottom-0 p-5">
-            <p className="panel-title">Retrato del desarrollador</p>
-            <p className="mt-2 text-[0.58rem] uppercase tracking-[0.2em] text-[color:var(--muted)]">
-              Espacio reservado para tu foto
-            </p>
-          </div>
-        </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
           <div className="profile-detail panel rounded-sm p-5">
             <p className="panel-title">Disponibilidad //</p>
